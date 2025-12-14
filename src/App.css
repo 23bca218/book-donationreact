@@ -1,0 +1,74 @@
+/* ----------- GENERAL STYLES ----------- */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fa; /* light clean background */
+  color: #333;
+  text-align: center;
+}
+
+/* ----------- NAVBAR ----------- */
+nav {
+  background: #222;
+  padding: 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ff9800;
+}
+
+/* ----------- INPUT FIELDS ----------- */
+input, textarea {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* ----------- BUTTON ----------- */
+button, .btn, form input[type="submit"] {
+  display: block;
+  margin: 15px auto;
+  padding: 10px 20px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+button:hover, .btn:hover, form input[type="submit"]:hover {
+  background: #0056b3;
+}
+
+/* ----------- BOX ----------- */
+.page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.box {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.box h2 {
+  color: #007bff;
+  margin-bottom: 20px;
+}

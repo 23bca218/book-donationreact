@@ -1,0 +1,87 @@
+/* Register.css */
+body {
+  background: url('https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1350&q=80') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.register-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 35px 30px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  text-align: center;
+  color: #2a3d66;
+}
+
+.register-container h2 {
+  font-size: 2.3rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.register-container h2::before {
+  content: "📚 ";
+  font-size: 2.6rem;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+.register-input {
+  width: 90%;
+  padding: 12px 14px;
+  margin: 12px 0 6px 0;
+  font-size: 1.1rem;
+  border: 2px solid #89c9f9;
+  border-radius: 10px;
+  transition: border-color 0.25s ease;
+}
+
+.register-input:focus {
+  border-color: #2b75e4;
+  outline: none;
+  box-shadow: 0 0 10px #2b75e4aa;
+}
+
+.register-error {
+  color: #e74c3c;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin: 3px 0 10px 0;
+  text-align: left;
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+  letter-spacing: 0.3px;
+}
+
+.register-button {
+  margin-top: 20px;
+  width: 95%;
+  padding: 14px 0;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: white;
+  background: linear-gradient(90deg, #4169e1 0%, #1e3c72 100%);
+  border: none;
+  border-radius: 35px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px #4169e1aa;
+  transition: background 0.3s ease;
+}
+
+.register-button:hover {
+  background: linear-gradient(90deg, #1e3c72 0%, #4169e1 100%);
+  box-shadow: 0 7px 20px #1e3c72cc;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 480px) {
+  .register-container {
+    width: 90%;
+    margin: 40px auto;
+  }
+}
